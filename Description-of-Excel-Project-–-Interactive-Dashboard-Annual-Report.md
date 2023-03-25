@@ -1,6 +1,9 @@
 # Excel Project – Interactive Dashboard Annual Report
+
 **Objective**:The objective of the project was to create an annual sales report. so that, they can understand their customers and grow more sales next Year.
+
 **Tool Used:** Excel.
+
 **Project Link:** [https://github.com/CharuVashist98/Excel-Project](https://github.com/CharuVashist98/Excel-Project)
 
 ## Aim:
